@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freemans Bay Dental Centre | Healthy Smiles, Trusted Care</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .testimonial-slider {
+            transition: transform 0.5s ease-in-out;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        .map-container {
+            overflow: hidden;
+            padding-bottom: 56.25%;
+            position: relative;
+            height: 0;
+        }
+        .map-container iframe {
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 100%;
+            position: absolute;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i class="fas fa-tooth text-blue-500 text-2xl mr-2"></i>
+                        <span class="text-xl font-semibold text-blue-800">Freemans Bay Dental Centre</span>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="#" class="text-blue-700 border-b-2 border-blue-500 px-3 py-2 text-sm font-medium">Home</a>
+                    <a href="#" class="text-gray-500 hover:text-blue-700 px-3 py-2 text-sm font-medium">About Us</a>
+                    <a href="#" class="text-gray-500 hover:text-blue-700 px-3 py-2 text-sm font-medium">Services</a>
+                    <a href="#" class="text-gray-500 hover:text-blue-700 px-3 py-2 text-sm font-medium">Testimonials</a>
+                    <a href="#" class="text-gray-500 hover:text-blue-700 px-3 py-2 text-sm font-medium">Contact</a>
+                </div>
+                <div class="-mr-2 flex items-center md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-blue-500" aria-controls="mobile-menu" aria-expanded="false" id="mobile-menu-button">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="pt-2 pb-3 space-y-1">
+                <a href="#" class="bg-blue-50 text-blue-700 block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="#" class="text-gray-500 hover:bg-blue-50 hover:text-blue-700 block px-3 py-2 rounded-md text-base font-medium">About Us</a>
+                <a href="#" class="text-gray-500 hover:bg-blue-50 hover:text-blue-700 block px-3 py-2 rounded-md text-base font-medium">Services</a>
+                <a href="#" class="text-gray-500 hover:bg-blue-50 hover:text-blue-700 block px-3 py-2 rounded-md text-base font-medium">Testimonials</a>
+                <a href="#" class="text-gray-500 hover:bg-blue-50 hover:text-blue-700 block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+  <!-- Hero Section -->
+<section id="home" class="relative min-h-screen overflow-hidden"> 
+    <!-- Hero Image with Overlay -->
+    <div class="absolute inset-0">
+        <img 
+            src="Gemini_Generated_Image_nswp9mnswp9mnswp.png" 
+            alt="Beautiful, healthy smile"
+            class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 hero-gradient"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-end min-h-screen"> <!-- moved to right -->
+            <div class="max-w-2xl text-right"> <!-- text aligned right -->
+                <div>
+                    <p class="text-blue-600 text-sm font-medium tracking-wider uppercase mb-4" style="opacity: 0.9;">
+                        We are here to help
+                    </p>
+                    
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-blue-600 leading-tight mb-6">
+                        Beautiful, Healthy and
+                        <span class="block">Affordable Smile</span>
+                    </h1>
+                    
+                    <p class="text-lg sm:text-xl text-blue-600 max-w-xl mb-8" style="opacity: 0.9; margin-left:auto;">
+                        We are here to help you and your family create and maintain a beautiful,
+                        healthy and affordable smile that you will be proud to show.
+                    </p>
+                    
+                    <!-- Updated Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-end">
+                        <a href="#contact" class="px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg shadow hover:bg-blue-700 transition">
+                            Book Now
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                        
+                        <a href="tel:093613610" class="px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg shadow hover:bg-blue-700 transition">
+                            <i class="fas fa-phone mr-2"></i>
+                            Call Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Left Navigation Arrow Only -->
+    <div class="absolute left-4 top-1/2 transform -translate-y-1/2 z-20">
+        <button class="text-white hover:bg-white hover:bg-opacity-10 p-3 rounded-full" style="opacity: 0.6;">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+    </div>
+</section>
+<!-- Services Section -->
+<div class="py-12 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center">
+      <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+        Our Dental Services
+      </h2>
+      <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+        Comprehensive care for your entire family
+      </p>
+    </div>
+
+    <div class="mt-10">
+      <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        
+        <!-- Service 1 -->
+        <div class="service-card bg-blue-50 rounded-lg p-6 text-center shadow-sm hover:shadow-md transition">
+          <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-md bg-blue-100 text-blue-600">
+            <i class="fas fa-teeth-open text-xl"></i>
+          </div>
+          <h3 class="mt-4 text-lg font-semibold text-gray-900">General Dentistry</h3>
+          <p class="mt-2 text-base text-gray-600">
+            Routine checkups, thorough cleanings, cavity fillings, gum disease treatment, 
+            and preventive care designed to maintain lifelong oral health.
+          </p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card bg-blue-50 rounded-lg p-6 text-center shadow-sm hover:shadow-md transition">
+          <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-md bg-blue-100 text-blue-600">
+            <i class="fas fa-smile text-xl"></i>
+          </div>
+          <h3 class="mt-4 text-lg font-semibold text-gray-900">Cosmetic Dentistry</h3>
+          <p class="mt-2 text-base text-gray-600">
+            Professional teeth whitening, custom veneers, bonding, and reshaping 
+            to improve the color, shape, and confidence of your smile.
+          </p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card bg-blue-50 rounded-lg p-6 text-center shadow-sm hover:shadow-md transition">
+          <div class="mx-auto flex items-center justify-center h-12 w-12 rounded-md bg-blue-100 text-blue-600">
+            <i class="fas fa-ambulance text-xl"></i>
+          </div>
+          <h3 class="mt-4 text-lg font-semibold text-gray-900">Emergency Dental Care</h3>
+          <p class="mt-2 text-base text-gray-600">
+            Same-day urgent care for toothaches, chipped or knocked-out teeth, 
+            broken crowns, and other dental injuries requiring immediate attention.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <!-- Meet the Dentist Section -->
+    <div class="py-12 bg-blue-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-8 items-center">
+                <div class="mb-8 lg:mb-0">
+                    <img class="rounded-lg shadow-lg w-full max-w-md mx-auto" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Dr. Sarah Johnson">
+                </div>
+                <div>
+                    <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                        Meet Dr. Sandeep Nagpal
+                    </h2>
+                    <p class="mt-4 text-lg text-gray-500">
+Dr. Sandeep Nagpal is the Principal Dentist and Director at Freemans Bay Dental, bringing over 26 years of experience—19 of those spent caring for patients in New Zealand. Known for his gentle chairside manner, calm approach, and commitment to patient comfort, he has been serving the Ponsonby community since 2012. Dr. Nagpal takes time to understand each patient's needs, discusses all suitable treatment options, and ensures the chosen plan aligns with both their oral health goals and budget. After completing a bridging course at the University of Otago, he began practicing in Auckland in 2006, later gaining valuable experience in New Plymouth before returning to Auckland to take over Freemans Bay Dental Centre in 2012.                    </p>
+                    <p class="mt-4 text-lg text-gray-500">
+Since then, Dr. Nagpal has dedicated himself to providing high-quality, compassionate dental care while continually upskilling through courses, workshops, and conferences. He is a member of the Dental Council, Auckland Dental Association, and the New Zealand Dental Association. Outside of dentistry, he enjoys spending time outdoors with his wife and two sons, often biking or playing tennis. Patients describe him as kind, thorough, and exceptionally gentle—making him a trusted dental professional for families across the community.                    </p>
+                    <div class="mt-6">
+                        <div class="inline-flex rounded-md shadow">
+                            <a href="#" class="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700">
+                                Learn more about our team
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <div class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    What Our Patients Say
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+                    Don't just take our word for it - hear from our happy patients
+                </p>
+            </div>
+
+            <div class="mt-10 relative overflow-hidden">
+                <div class="flex testimonial-slider" id="testimonial-slider">
+                    <!-- Testimonial 1 -->
+                    <div class="w-full flex-shrink-0 px-4">
+                        <div class="bg-blue-50 rounded-lg p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="flex-shrink-0">
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Micheal Williams</p>
+                                    <div class="flex">
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                    </div>
+                                </div>  
+                            </div>
+                            <p class="text-gray-600">
+                                "I have been a client for almost 15 years and I have always received great service from Freemans Bay Dental Centre. They have been very accommodating of my busy schedule and have fit me in when I've had last minute work commitments and I've needed to reschedule. They are very professional and well priced. They even occasionally have specials for discounted checkups which are great to look out for! I can't recommend them highly enough "
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="w-full flex-shrink-0 px-4">
+                        <div class="bg-blue-50 rounded-lg p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="flex-shrink-0">
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Colvin Dewel</p>
+                                    <div class="flex">
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-600">
+                                "Wow! I have never had such an incredible dentist experience. Excellent communication, quickly set up and booked in as a new client, I wasn't forced to overspend and was given the right treatment, great dentist and hygienist. Felt comfortable and safe during the experience as someone who's scared of the dentist. Had dental pain and was booked in immediately. Will be going back for as long as I'm in Auckland. Thanks guys"
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="w-full flex-shrink-0 px-4">
+                        <div class="bg-blue-50 rounded-lg p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="flex-shrink-0">
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Deborah Mcgranaham</p>
+                                    <div class="flex">
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-600">
+                                This is the best most fabulous dental practice I've ever been to. The dentist, Dr Sandeep, takes time to communicate with you so you are well informed of choices and treatments upfront. Dr Sandeep is the most caring, kind dentist I have found. The practice manager Monika is highly professional with a warm personality and so understanding, as I had many delays getting to my appointments.
+I've been to many dentists, I've lived a full life all over the world. I will always choice this Freemans Bay Dental practice over any other in the world.
+Im a nervous patient, from soo many dentists telling me soo many different things, loosing teeth from a filling built to high. Kindness and communication are keys to a successful practice. Excellence of work goes without saying. So, yes 5 stars is bare minimum for Freemans bay Dental practice. I will be your new regular always. I highly recommend going there if having the best is important to you."
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 4 -->
+                    <div class="w-full flex-shrink-0 px-4">
+                        <div class="bg-blue-50 rounded-lg p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="flex-shrink-0">
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Nicole Jelicich</p>
+                                    <div class="flex">
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-600">
+                                "The best dentist I have ever been to ! Gentle thorough and pain free- great staff in this practice."
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 5 -->
+                    <div class="w-full flex-shrink-0 px-4">
+                        <div class="bg-blue-50 rounded-lg p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="flex-shrink-0">
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Jaimee Spray</p>
+                                    <div class="flex">
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-600">
+                                "Thank you so much Sandeep for taking such great care of me and my teeth. I'm someone who had had a huge irrational fear of dentists for a long time, but the team have always put me at ease and made sure I'm comfortable and calm. I happily commute from west Auckland to visit this dental centre. Looking forward to trying some teeth whitening in future! Cheers."
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 6 -->
+                    <div class="w-full flex-shrink-0 px-4">
+                        <div class="bg-blue-50 rounded-lg p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="flex-shrink-0">
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Bridget Wilson</p>
+                                    <div class="flex">
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-600">
+                                "Sandeep is the best dentist I've ever seen. He's gentle and sweet and explains the process clearly each time. And Monika is wonderful too; very  patient and kind. Between the two of them in their tastefully designed rooms, the experience is real five-star service!"
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 7 -->
+                    <div class="w-full flex-shrink-0 px-4">
+                        <div class="bg-blue-50 rounded-lg p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="flex-shrink-0">
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Tameka Vahatu</p>
+                                    <div class="flex">
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-600">
+                                "Absolutely fantastic Dental Centre. I cannot recommend this clinic enough, especially to anyone whose past Dental experiences have left them fearful of a visit. The team truly take care of you, they're most definitely gentle and the dental work is supreme. Many years on, thank you Sandeep & team for continuing to make a trip to the Dentist a genuinely enjoyable experience!"
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 8 -->
+                    <div class="w-full flex-shrink-0 px-4">
+                        <div class="bg-blue-50 rounded-lg p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="flex-shrink-0">
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Nicholas Jack</p>
+                                    <div class="flex">
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-600">
+                                "I've been going to Freemans Bay Dental Centre for over five years now and have always had excellent service. Recently I had teeth whitening and needed it before a weekend out, and Sandeep and his team bent over backwards to fit me in - thank you!"
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 9 -->
+                    <div class="w-full flex-shrink-0 px-4">
+                        <div class="bg-blue-50 rounded-lg p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="flex-shrink-0">
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Riya Bhatia</p>
+                                    <div class="flex">
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-600">
+                                "I have been going to Freeman's Bay for a few years now and the staff have always been super lovely. I recently got my teeth whitened for the first time here and the experience was made so comfortable for me. I can definitely see the difference and am so happy with the results. I would highly recommend Freeman's Bay Dental clinic."
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 10 -->
+                    <div class="w-full flex-shrink-0 px-4">
+                        <div class="bg-blue-50 rounded-lg p-6">
+                            <div class="flex items-center mb-4">
+                                <div class="flex-shrink-0">
+                                </div>
+                                <div class="ml-3">
+                                    <p class="text-sm font-medium text-gray-900">Grant Edwards</p>
+                                    <div class="flex">
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                        <i class="fas fa-star text-yellow-400"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="text-gray-600">
+                                "Fabulous  dentist! You know when you've found a good dentist because you want to have checkup every week. I drive 2 hours every time I need to see Sandeep and I'd drive from Wellington if I had to. I always feel like a million dollars every time I walk out his door. Best injection giver in the country!"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex justify-center mt-6 space-x-4">
+                    <button id="prev-testimonial" class="p-2 rounded-full bg-blue-100 text-blue-600 hover:bg-blue-200">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button id="next-testimonial" class="p-2 rounded-full bg-blue-100 text-blue-600 hover:bg-blue-200">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="py-12 bg-blue-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-8">
+                <div class="mb-8 lg:mb-0">
+                    <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                        Contact Us
+                    </h2>
+                    <p class="mt-4 text-lg text-gray-500">
+                        We're here to answer your questions and schedule your next appointment.
+                    </p>
+                    
+                    <div class="mt-8">
+                        <div class="flex items-start mb-6">
+                            <div class="flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-blue-600 text-xl"></i>
+                            </div>
+                            <div class="ml-3">
+                                <h3 class="text-lg font-medium text-gray-900">Our Location</h3>
+                                <p class="mt-1 text-gray-600">40 College Hill, Freemans Bay<br>Auckland 1011</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start mb-6">
+                            <div class="flex-shrink-0">
+                                <i class="fas fa-phone-alt text-blue-600 text-xl"></i>
+                            </div>
+                            <div class="ml-3">
+                                <h3 class="text-lg font-medium text-gray-900">Phone</h3>
+                                <p class="mt-1 text-gray-600">
+                                    <a href="tel:+6493613610" class="hover:text-blue-700">09 361 3610</a>
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0">
+                                <i class="fas fa-envelope text-blue-600 text-xl"></i>
+                            </div>
+                            <div class="ml-3">
+                                <h3 class="text-lg font-medium text-gray-900">Email</h3>
+                                <p class="mt-1 text-gray-600">
+                                    <a href="mailto:info@freemansbaydental.co.nz" class="hover:text-blue-700">info@freemansbaydental.co.nz</a>
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h3 class="text-lg font-medium text-gray-900">Office Hours</h3>
+                            <ul class="mt-2 text-gray-600">
+                                <li class="py-1">Monday: 9:00 AM - 5:00 PM</li>
+                                <li class="py-1">Tuesday: 9:00 AM - 5:00 PM</li>
+                                <li class="py-1">Wednesday: 9:00 AM - 4:00 PM</li>
+                                <li class="py-1">Thursday: 9:00 AM - 5:00 PM</li>
+                                <li class="py-1">Friday: 9:00 AM - 5:00 PM</li>
+                                <li class="py-1">Saturday: Closed</li>
+                                <li class="py-1">Sunday: Closed</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div>
+                    <div class="bg-white p-4 rounded-lg shadow-sm">
+                        <div class="map-container">
+<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6385.485233140361!2d174.7458206!3d-36.8486398!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d0d478df3e9ce59%3A0x67fbe2b283ba4411!2sFreemans%20Bay%20Dental%20Centre!5e0!3m2!1sen!2snz!4v1755854064658!5m2!1sen!2snz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-white">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="border-t border-gray-200 pt-8 md:flex md:items-center md:justify-between">
+                <div class="flex justify-center space-x-6 md:order-2">
+                    <a href="#" class="text-gray-400 hover:text-blue-500">
+                        <span class="sr-only">Facebook</span>
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-500">
+                        <span class="sr-only">Instagram</span>
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-500">
+                        <span class="sr-only">Twitter</span>
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                </div>
+                <div class="mt-8 md:mt-0 md:order-1">
+                    <p class="text-center text-base text-gray-400">
+                        &copy; 2023 BrightSmile Dental Clinic. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- n8n Chatbot Widget -->
+    <div id="chatbot-container" style="
+        position: fixed;
+        bottom: 25px;
+        right: 25px;
+        z-index: 9999;
+    ">
+        <iframe 
+            id="chatbot-frame"
+            src="https://riagents.app.n8n.cloud/webhook/8f427031-1110-4ea3-aef7-5d06ba7d5bce/chat"
+            style="
+                width: 350px;
+                height: 450px;
+                border: none;
+                border-radius: 12px;
+                display: none;
+                box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+            ">
+        </iframe>
+        <!-- Chat toggle button -->
+        <button id="chatbot-toggle" style="
+            background-color: #2563eb;  
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            border: none;
+            color: white;
+            font-size: 28px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        ">
+            💬
+        </button>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Testimonial slider
+        let currentTestimonial = 0;
+        const testimonials = document.querySelectorAll('#testimonial-slider > div');
+        const totalTestimonials = testimonials.length;
+        const slider = document.getElementById('testimonial-slider');
+
+        function showTestimonial(index) {
+            if (index < 0) {
+                index = totalTestimonials - 1;
+            } else if (index >= totalTestimonials) {
+                index = 0;
+            }
+            
+            currentTestimonial = index;
+            const offset = -currentTestimonial * 100;
+            slider.style.transform = `translateX(${offset}%)`;
+        }
+
+        document.getElementById('prev-testimonial').addEventListener('click', function() {
+            showTestimonial(currentTestimonial - 1);
+        });
+
+        document.getElementById('next-testimonial').addEventListener('click', function() {
+            showTestimonial(currentTestimonial + 1);
+        });
+
+        // Auto-advance testimonials
+        setInterval(function() {
+            showTestimonial(currentTestimonial + 1);
+        }, 20000);
+
+        <!-- n8n Chat Widget -->
+        <link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+
+        <script type="module">
+            import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+            createChat({
+                webhookUrl: 'https://riagents.app.n8n.cloud/webhook/8f427031-1110-4ea3-aef7-5d06ba7d5bce/chat',
+                target: 'body',
+                mode: 'window'
+            });
+        </script>
+
+    </script>
+</body>
+</html>
